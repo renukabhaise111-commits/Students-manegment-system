@@ -1,4 +1,5 @@
-                                              **🎓 Student Management System**
+**🎓 Student Management System**
+
 
 **📌 Introduction**
 
@@ -46,6 +47,7 @@ python student_management.py
 **📋 Main Menu**
 
 <img width="379" height="263" alt="image" src="https://github.com/user-attachments/assets/cd82192c-86d9-4f84-aa0e-2b8f75ce6f4c" />
+
 
 
 **📚 What I Learned**
